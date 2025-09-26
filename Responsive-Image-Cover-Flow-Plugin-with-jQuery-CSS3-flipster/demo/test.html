@@ -1,0 +1,56 @@
+<!doctype html>
+<html class="no-js">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Flipster Demo</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=550, initial-scale=1">
+
+    <link rel="stylesheet" href="test.css">
+    <link rel="stylesheet" href="../dist/jquery.flipster.min.css">
+
+    <script src="jquery.min.js"></script>
+    <script src="../dist/jquery.flipster.min.js"></script>
+</head>
+
+<body>
+    <article id="demo-carousel" class="demo">
+        <h2>پزشکان دامپزشکی پت پارادایز</h2>
+        <div id="carousel">
+            <ul class="flip-items">
+                <li data-flip-title="saba">
+                    <img src="img/text1.gif">
+                </li>
+                <li data-flip-title="ali">
+                    <img src="img/text2.gif">
+                </li>
+                <li data-flip-title=" erfan">
+                    <img src="img/text3.gif">
+                </li>
+                <li data-flip-title="mohi">
+                    <img src="img/text4.gif">
+                </li>
+                <li data-flip-title=" soofia">
+                    <img src="img/text5.gif">
+                </li>
+                <li data-flip-title=" salva">
+                    <img src="img/text6.gif">
+                </li>
+            </ul>
+        </div>
+
+        <script>
+            var carousel = $("#carousel").flipster({
+                style: 'carousel',
+                spacing: -0.5,
+                nav: true,
+                buttons: true,
+            });
+        </script>
+
+
+    </article>
+
+</body>
