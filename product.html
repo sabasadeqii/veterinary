@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pet paradise</title>
+    <link rel="stylesheet" href="./product.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="dir d-flex justify-content-between">
+        <!-- -----------------------------hamburger menu--------------------------------------- -->
+        <div class=" d-lg-none d-md-none d-sm-flex d-flex">
+            <!------- icon hamburgur ----------->
+            <button class="navbar-toggler d-flex d-sm-flex d-lg-none  p-2" data-bs-toggle="offcanvas"
+                data-bs-target="#menu">
+                <img src="pic/icons8-menu-50.png" class="menu-logo m-auto" alt="">
+            </button>
+            <!-- --------------- offcanvas ----------------------- -->
+            <div class=" offcanvas offcanvas-end d-block d-sm-block d-lg-none " id="menu">
+                <div class="offcanvas-header">
+                    <div class="m-auto d-flex gap-1">
+                        <img class="pic-category m-auto" src="pic/offcanvas-logo.png" alt="logo">
+                        <span class=" m-auto matn" id="brand-name">پت پارادایز</span>
+                        <img class="pic-category m-auto" src="pic/offcanvas-logo.png" alt="logo">
+                    </div>
+                    <div>
+                        <a href="product.html">
+                            <button class=" btn-close justify-content-start"></button>
+                        </a>
+                    </div>
+                </div>
+                <hr class="w-75 m-auto border-1">
+                <div class="offcanvas-body mt-2">
+                    <div class="accordion" id="hamburger">
+                        <!-- doctors -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <a class="accordion-button collapsed text-decoration-none" data-bs-toggle="collapse"
+                                    href="#subcategory">
+                                    <img class="pic-category" src="pic/icons8-veterinarian-50.png" alt="">
+                                    <span class="m-3 top-menu"> نام پزشکان </span>
+                                </a>
+                            </div>
+                            <ul class="accordion-collapse collapse  list-group" id="subcategory"
+                                data-bs-parent="#hamburger">
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between" href="#">
+                                        <span class="d-block"> صبا صادقی </span>
+                                        <span class="badge bg-success"> 5.0 </span>
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black d-flex justify-content-between" href="#">
+                                        <span class="d-block"> علی امیدی</span>
+                                        <span class="badge bg-success"> 4.9 </span>
+
+                                    </a></li>
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between" href="#">
+                                        <span class="d-block"> عرفان جهانبخش</span>
+                                        <span class="badge bg-success"> 4.8 </span>
+
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black d-flex justify-content-between" href="#">
+                                        <span class="d-block"> محدثه جهان آرا</span>
+                                        <span class="badge bg-success"> 4.7 </span>
+
+                                    </a></li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black d-flex justify-content-between" href="#">
+                                        <span class="d-block"> صوفیا شرق</span>
+                                        <span class="badge bg-success"> 4.6 </span>
+
+                                    </a></li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black d-flex justify-content-between" href="#">
+                                        <span class="d-block"> سلوا پیکانی</span>
+                                        <span class="badge bg-success"> 4.5 </span>
+
+                                    </a></li>
+                            </ul>
+                        </div>
+                        <!-------------------------------------- خدمات ----------------------------------->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <a class="accordion-button collapsed text-decoration-none" data-bs-toggle="collapse"
+                                    href="#subpopular">
+                                    <img class="pic-category" src="pic/icons8-veterinarian-30.png" alt="">
+                                    <span class="m-3 top-menu"> خدمات </span>
+                                </a>
+                            </div>
+                            <ul class="accordion-collapse collapse  list-group" id="subpopular"
+                                data-bs-parent="#hamburger">
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between" href="#">
+
+                                        <span class="d-block"> جراحی حیوانات</span>
+
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between"
+                                        href="item.html">
+
+                                        <span class="d-block"> آرایشگاه سگ و گربه (آرایشگاه حیوانات) </span>
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between"
+                                        href="item.html">
+
+                                        <span class="d-block"> آزمایشگاه تشخیصی</span>
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between"
+                                        href="item.html">
+
+                                        <span class="d-block"> پت شاپ</span>
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between"
+                                        href="item.html">
+
+                                        <span class="d-block"> واکسیناسیون و چکاپ</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- ------------------- ساعت کاری --------------------- -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <a class="accordion-button collapsed text-decoration-none" data-bs-toggle="collapse"
+                                    href="#subhour">
+                                    <img class="pic-category" src="pic/icons8-hour-48.png" alt="">
+                                    <span class="m-3 top-menu"> ساعات کاری </span>
+                                </a>
+                            </div>
+                            <ul class="accordion-collapse collapse  list-group" id="subhour"
+                                data-bs-parent="#hamburger">
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between" href="#">
+
+                                        <span class="d-block">روزهای عادی : از 11:00 تا 21:00</span>
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black" href="#"> روزهای
+                                        پنجشنبه : از 11:00 تا
+                                        21:00
+                                    </a></li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black" href="#"> روزهای
+                                        جمعه : از 14:00 تا
+                                        19:00
+                                    </a></li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black" href="#"> تعطیلات
+                                        رسمی : از 14:00 تا
+                                        19:00
+                                    </a></li>
+                            </ul>
+                        </div>
+
+                        <!-- branches -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <a class="accordion-button collapsed text-decoration-none" data-bs-toggle="collapse"
+                                    href="#subbranch">
+                                    <img class="pic-category" src="pic/icons8-location-24.png" alt="">
+                                    <span class="m-3 top-menu"> شعب </span>
+                                </a>
+                            </div>
+                            <ul class="accordion-collapse collapse  list-group" id="subbranch"
+                                data-bs-parent="#hamburger">
+                                <li class="list-group-item list-group-item-action">
+                                    <a class="text-decoration-none text-black d-flex justify-content-between" href="#">
+
+                                        <span class="d-block">تهران</span>
+                                    </a>
+                                </li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black" href="#"> شیراز </a></li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black" href="#"> مشهد </a></li>
+                                <li class="list-group-item list-group-item-action"><a
+                                        class="text-decoration-none text-black" href="#"> گرگان </a></li>
+                            </ul>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+        </div>
+        <!-- ----------------------------logo------------------------------------ -->
+        <!-- div logo desktop -->
+        <div class="d-lg-flex d-md-flex text-hov  div-logo  p-1">
+            <div class="m-auto">
+                <a href="index.html" class="d-flex text-decoration-none mt-1 gap-1">
+                    <img src="pic/logo-paw-green.png" class="img-logo d-flex d-lg-flex d-md-flex " alt="logo">
+                    <p class=" mt-2 p-logo matn ">پت پارادایز</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- main nav div  -->
+        <div class="column-gap-5 d-lg-flex d-md-flex d-sm-none d-none align-items-center text">
+            <!-- khadamat -->
+            <div class="mega-dropdown d-lg-flex d-md-flex d-sm-flex d-none">
+                <a href="" class="dropdown-toggle d-lg-block text-hov d-md-block d-sm-block d-none"
+                    data-bs-toggle="dropdown">درباره ی ما</a>
+                <div class="mega-menu text-center">
+                    <div class="menu-column">
+                        <h5 class="text-center">خدمات </h5>
+                        <hr class="w-75 m-auto mb-3">
+                        <a href="#">پت شاپ</a>
+                        <a href="#">آرایشگاه حیوانات</a>
+                        <a href="#">واکسیناسیون</a>
+                        <a href="#">جراحی حیوانات</a>
+                    </div>
+
+                    <div class="menu-column">
+                        <h5 class="text-center">بخش ها</h5>
+                        <hr class="w-75 m-auto mb-3">
+                        <a href="#">کلینیک پرندگان زینتی</a>
+                        <a href="#">بخش ام آر آی حیوانات</a>
+                        <a href="#">بیمه درمان حیوانات خانگی </a>
+                        <a href="#"> پت شاپ شبانه روزی</a>
+                    </div>
+
+                    <div class="menu-column brand-dropdown">
+                        <h5 class="text-center">برند محصولات</h5>
+                        <hr class="w-75 m-auto mb-3">
+                        <a href="#">تست آف د وایلد</a>
+                        <a href="#">جوسرا و جوسی</a>
+                        <a href="#">هپی داگ</a>
+                        <a href="#">مونلو</a>
+                    </div>
+                </div>
+            </div>
+            <!-- لیست پزشکان -->
+            <div class=" mega-dropdown-dr d-lg-flex d-md-flex d-sm-none">
+                <a href="" class="dropdown-toggle d-lg-block text-hov d-md-block d-sm-block d-none"
+                    data-bs-toggle="dropdown">لیست پزشکان</a>
+                <div class="mega-menu-dr">
+                    <div class="menu-column text-center">
+                        <h5>پزشکان پت پارادایز </h5>
+                        <hr>
+                        <a href="#">صبا صادقی</a>
+                        <a href="#">علی امیدی</a>
+                        <a href="#">عرفان جهانبخش</a>
+                        <a href="#">محدثه جهان آرا</a>
+                        <a href="#">سلوا پیکانی</a>
+                    </div>
+                </div>
+            </div>
+            <!-- اخبار و دانستنی ها -->
+            <div class=" text-hov d-lg-flex d-md-flex d-sm-none akhbar-none">
+                <a href=""> دانستنی ها</a>
+            </div>
+            <!-- پرسش و پاسخ -->
+            <div class=" text-hov d-lg-flex d-md-flex d-sm-none question">
+                <a href="" class="question">پرسش و پاسخ</a>
+            </div>
+            <!-- ارتباط با ما -->
+            <div class=" text-hov d-lg-flex d-md-none d-sm-none d-none">
+                <a href="">ارتباط با ما</a>
+            </div>
+
+        </div>
+
+        <!---------- sign in and search icon div -------->
+        <div class="d-flex  gap-1 icon-3">
+            <!----------- sign in/register ----------->
+            <div class=" p-1 d-lg-flex d-md-flex d-sm-none d-none register">
+                <div class="d-flex register mt-1">
+                    <a href="sign-in.html ">
+                        <button class=" btn btn-light m-1 sign-in register "><img src="pic/signin.svg"
+                                alt="sign in">ورود
+                            |
+                            ثبت‌
+                            نام</button>
+                    </a>
+                </div>
+                <!------- basket ------>
+                <div class="mt-2">
+                    <button id="show_bas" class=" btn btn-light position-relative" data-bs-toggle="offcanvas"
+                        data-bs-target="#basketOffcanvas" onclick="show_bas()">
+                        <img src="pic/basket.svg" alt="">
+                        <span class="position-absolute top-0  start-100 translate-middle badge rounded-pill bg-danger"
+                            id="counter">
+                            0
+                        </span>
+                    </button>
+                </div>
+                <!--- Offcanvas سبد خرید --->
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="basketOffcanvas" aria-labelledby="basketLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="basketLabel"></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body" id="cart-items">
+                        <div id="emptybas" class="text-center">
+                            <img src="pic/empty-basket.png" class="mt-5" style="max-width:350px;" />
+                            <h4 class="mt-4 matn">سبد خرید خالی است!</h4>
+                        </div>
+                        <div id="listp"></div>
+                    </div>
+                </div>
+                <!-- 3 imgs (heart- sign in and basket) for md and sm screens -->
+                <div class=" d-lg-none d-md-none d-sm-flex d-flex">
+                    <div class="d-flex gap-1">
+                        <!-- heart icon -->
+                        <div>
+                            <a href="#">
+                                <button class=" btn btn-light  sign-in three-icon"><img src="pic/heart.svg"
+                                        alt="sign in" onclick="show_fav()">
+                                </button>
+                            </a>
+                        </div>
+                        <!-- basket img mobile -->
+                        <div class="">
+                            <button class="btn btn-light position-relative" data-bs-toggle="offcanvas"
+                                data-bs-target="#basketOffcanvas2">
+                                <img src="pic/basket.svg" alt="">
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                                    id="cart-count" style="font-family: eng;">
+                                    0
+                                </span>
+                            </button>
+                        </div>
+                        <!--- Offcanvas سبد خرید  mobile--->
+                        <div class="offcanvas offcanvas-start" tabindex="-1" id="basketOffcanvas2"
+                            aria-labelledby="basketLabel">
+                            <div class="offcanvas-header ">
+                                <h5 class="offcanvas-title" id="basketLabel"> </h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="offcanvas-body" id="cart-items2">
+                                <div id="emptybas2" class="text-center">
+                                    <img src="pic/empty-basket.png" class="mt-5" style="max-width:350px;" />
+                                    <h4 class="mt-4 matn">سبد خرید خالی است!</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- sign in img -->
+                        <div>
+                            <a href="sign-in.html">
+                                <button class=" btn btn-light  sign-in three-icon"><img src="pic/signin.svg"
+                                        alt="sign in">
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </nav>
+    <!-- ------------------------end of nav bar ------------------------ -->
+    <section class="container-fluid mx-auto p-1 ">
+        <h5 class="mt-4 text-secondary fw-bold p-2 matn"> محصولات بیمارستان دامپزشکی پت پارادایز </h5>
+        <!-- ----- general div filter and products --- -->
+        <div class=" p-1 d-flex flex-column flex-lg-row gap-3 ">
+            <!-- ---- filters ------ -->
+            <div class="filter w-25 border rounded-2 p-3 d-none d-sm-none d-md-none d-lg-block news-div mt-4">
+                <h4 class="mt-2 top-menu text-center matn">فیلتر ها</h4>
+                <hr>
+                <div class="top-menu">
+                    <div class=" p-2">
+                        <label class="d-block fw-bold matn"><input type="checkbox" class="m-2 mb-4 ">فقط کالاهای
+                            موجود</label>
+                    </div>
+                    <!------------------------------ doctor accordion ----------------- -->
+                    <div class="accordion " id="filterAccordion">
+                        <!-- نام پزشک -->
+                        <div class="accordion-item ">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button top-menu collapsed matn" data-bs-toggle="collapse"
+                                    data-bs-target="#brandCollapse">نام پزشک</button>
+                            </h2>
+                            <div id="brandCollapse" class="accordion-collapse collapse "
+                                data-bs-parent="#filterAccordion">
+                                <div class="accordion-body pt-2">
+                                    <!-- صبا -->
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">صبا صادقی</label>
+                                    </div>
+                                    <!-- علی -->
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">علی امیدی</label>
+                                    </div>
+                                    <!-- عرفان -->
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">عرفان جهانبخش</label>
+                                    </div>
+                                    <!-- محدثه  -->
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">محدثه جهان آرا</label>
+                                    </div>
+                                    <!-- سلوا  -->
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">سلوا پیکانی</label>
+                                    </div>
+                                    <!-- صوفیا -->
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="all">
+                                        <label class="form-check-label" for="all"> صوفیا شرق</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!------ day accordion ------->
+                        <div class="accordion-item ">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button top-menu collapsed matn" data-bs-toggle="collapse"
+                                    data-bs-target="#dayCollapse">روز</button>
+                            </h2>
+                            <div id="dayCollapse" class="accordion-collapse collapse "
+                                data-bs-parent="#filterAccordion">
+                                <div class="accordion-body pt-2">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">شنبه</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">یکشنبه</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">دوشنیه</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label"> سه شنبه</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label"> چهار شنبه</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end of day accordion -->
+                        <!-- khadamat  -->
+                        <div class="accordion-item ">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button top-menu collapsed matn" data-bs-toggle="collapse"
+                                    data-bs-target="#khadamatCollapse"> خدمات مورد نظر</button>
+                            </h2>
+                            <div id="khadamatCollapse" class="accordion-collapse collapse "
+                                data-bs-parent="#filterAccordion">
+                                <div class="accordion-body pt-2">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label"> واکسیناسیون</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">چکاپ </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">جراحی </label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">آرایشگاه </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end of khadamat accordion -->
+                        <!------ brand accordion ------->
+                        <div class="accordion-item ">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button top-menu collapsed matn" data-bs-toggle="collapse"
+                                    data-bs-target="#colorCollapse">برند</button>
+                            </h2>
+                            <div id="colorCollapse" class="accordion-collapse collapse "
+                                data-bs-parent="#filterAccordion">
+                                <div class="accordion-body pt-2 ">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">Monello</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">celebon</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label">Happy dog</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label"> Josera</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox">
+                                        <label class="form-check-label"> Royal canin</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- --------------------- -->
+                        <!------ price accordion ------->
+                        <div class="accordion-item ">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button top-menu collapsed matn" data-bs-toggle="collapse"
+                                    data-bs-target="#priceCollapse">قیمت</button>
+                            </h2>
+                            <div id="priceCollapse" class="accordion-collapse collapse "
+                                data-bs-parent="#filterAccordion">
+                                <div class="accordion-body pt-2 ">
+                                    <div class="mb-3 mt-3">
+                                        <div class="d-flex align-items-center gap-2">
+                                            <input type="text" id="inputMin" class="form-control" placeholder="از">
+                                            <span>تومان</span>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <div class="d-flex align-items-center gap-2">
+                                            <input type="text" id="inputMax" class="form-control" placeholder="تا">
+                                            <span>تومان</span>
+                                        </div>
+                                    </div>
+                                    <!-- دکمه‌ها -->
+                                    <div class="d-flex gap-2">
+                                        <!-- دکمه‌های کامل -->
+                                        <button class="btn btn-outline-custom w-100 dokme">حذف</button>
+                                        <button class="btn btn-custom w-100 dokme">اعمال فیلتر</button>
+                                        <!-- دکمه‌های آیکونی -->
+                                        <button
+                                            class="btn btn-outline-custom w-100 dokme-icon justify-content-center align-items-center">-</button>
+                                        <button
+                                            class="btn btn-custom w-100 dokme-icon justify-content-center align-items-center">+</button>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- --------------------- -->
+                    </div>
+                </div>
+            </div>
+            <!-- ------------------------------------------------------- -->
+            <!-- ----- div ax products ha - matn balash --- -->
+            <div class=" d-block w-100 justify-content-around mt-4 ">
+                <div class=" d-flex justify-content-between">
+                    <div class=" d-flex gap-3 top-menu">
+                        <p class="matn">
+                            <img class="" src="pic/moratabsazi.svg" alt="noratabsazi">
+                            مرتب سازی بر اساس:
+                        </p>
+                        <p class="text-danger matn">کمترین قیمت </p>
+                        <p class="d-none d-sm-none d-md-block d-lg-block matn">بیشترین قیمت</p>
+                        <p class="d-none d-sm-none d-md-block d-lg-block matn">جدیدترین‌ها</p>
+                        <p class="d-none d-sm-none d-md-block d-lg-block matn">پرفروش ترین ها</p>
+                    </div>
+                    <div class=" text-secondary fw-bold align-content-center top-menu">
+                        <p class="matn">935 کالا</p>
+                    </div>
+                </div>
+                <!-- ---------------------------------------------------------------- -->
+                <div class=" d-block p-2">
+                    <div class="d-flex  gap-5">
+                        <!-- product 1 -->
+                        <div class="bg-body rounded-3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi  bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket  mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">15%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center ">
+                                    <img src="pic/product3.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">1,980,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">1,700,000 تومان</h5>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 2 -->
+                        <div class="bg-body rounded-3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">8%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product2.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">1,400,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">1,090,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 3 -->
+                        <div class="bg-body rounded-3 product3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">10%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product4.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">1,980,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">1,250,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end of 3 products col 1 -->
+                    </div>
+                    <!-- end of satre 1 -->
+
+                    <!---------------------------------- satre 2 ------------------------>
+                    <div class="d-flex  gap-5 mt-4">
+                        <!-- product 1 -->
+                        <div class="bg-body rounded-3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">17%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product3.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                       <h5 class="text-decoration-line-through en-number  text-danger">1,650,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">1,197,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 2 -->
+                        <div class="bg-body rounded-3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">40%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product2.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">2,000,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">1,050,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 3 -->
+                        <div class="bg-body rounded-3 product3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">5%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product4.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">980,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">900,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end of 3 products satre 2 -->
+                    </div>
+                    <!-- end of satre 2 -->
+
+                    <!-- satre 3  -->
+                    <div class="d-flex  gap-5 mt-4">
+                        <!-- product 1 -->
+                        <div class="bg-body rounded-3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">10%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product3.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">1,980,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">1,250,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 2 -->
+                        <div class="bg-body rounded-3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">11%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product2.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">3,980,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">3,700,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 3 -->
+                        <div class="bg-body rounded-3 product3">
+                            <div class="">
+                                <div class="d-flex p-2 justify-content-between">
+                                    <div class=" d-flex gap-3 mt-1 p-2">
+                                        <i class="bi bi-heart " style="font-size:20px"></i>
+                                        <i class="bi bi-cart fa add_basket mt-1" style="font-size:20px"
+                                            onclick="add(this)"></i>
+                                    </div>
+                                    <div class="p-1">
+                                        <span class="badge bg-danger mt-2">17%</span>
+                                    </div>
+                                </div>
+                                <div class="w-auto text-center">
+                                    <img src="pic/product4.jpg" class="w-100" alt="">
+                                </div>
+                                <div class="text-center mt-3 pb-2">
+                                    <span class="matn">غذای سگ برند Ranvet</span>
+                                    <div class="text-center mt-3 bg-white m-auto mb-2">
+                                        <h5 class="text-decoration-line-through en-number  text-danger">1,880,000 تومان </h5>
+                                        <h5 class="gap-1 en-number">1,600,000 تومان</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end of 3 products satre3 -->
+                    </div>
+                    <!-- end of satre 3 -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-------------------------- footer ----------------------------->
+    <footer class="mt-5 p-2 ">
+        <!-- div logo and name -->
+        <div class=" d-flex justify-content-center mt-4">
+            <img src="pic/logo-paw-green.png" alt="logo">
+            <h2 class="mt-2 text matn">پت پارادایز</h2>
+            <img src="pic/logo-paw-green.png" alt="logo">
+
+        </div>
+        <hr>
+        <!-- main div text footer -->
+        <div class=" d-flex justify-content-around mt-3">
+            <!-- first div right -->
+            <div class="">
+                <div class="p-2 text-center">
+                    <h2>اطلاعات تماس</h2>
+                    <hr class="w-75 m-auto border-2">
+                </div>
+                <div class="flex-wrap mt-3 p-2">
+                    <p class="">
+                        <b>آدرس:</b>
+                        بزرگراه رسالت – بین چهار راه سرسبز – پلاک ۵۸۴ – مجتمع پت پارادایز
+                    </p>
+                    <p class="mt-5">
+                        <b>شماره تلفن تماس:</b>
+                        ۷۷۱۳۰۵۴۱ ۰۲۱ -۷۷۱۳۰۵۴۲ ۰۲۱ – ۷۷۴۴۹۱۴۷ ۰۲۱
+                    </p>
+                    <p class="mt-5">
+                        <b>شماره تلفن تماس اینترنتی:</b>
+                        ۰۹۹۰۹۰۳۸۸۲۶
+                    </p>
+                </div>
+            </div>
+            <!-- second div  -->
+            <div class=" f-link">
+                <div class="p-2 text-center">
+                    <h2> لینک های مفید</h2>
+                    <hr class="w-75 m-auto border-2">
+                </div>
+                <div class="flex-wrap mt-2 p-3">
+
+                    <p class="">
+                        <i aria-hidden="true" class="far fa-dot-circle"></i>
+                        کلینیک دامپزشکی
+                    </p>
+                    <p class="">
+                        <i aria-hidden="true" class="far fa-dot-circle"></i>
+                        آمبولانس و کلینیک سیار دامپزشکی
+                    </p>
+                    <p>
+                        <i aria-hidden="true" class="far fa-dot-circle"></i>
+                        پت شاپ و فروشگاه لوازم حیوانات
+                    </p>
+                    <p>
+                        <i aria-hidden="true" class="far fa-dot-circle"></i>
+                        داروخانه دامپزشکی
+                    </p>
+                    <p>
+                        <i aria-hidden="true" class="far fa-dot-circle"></i>
+                        پانسیون و بستری VIP
+                    </p>
+
+                </div>
+            </div>
+            <!-- third div- location -->
+            <div class=" p-2 f-location">
+                <div class="p-2 text-center">
+                    <h2> لوکیشن بیمارستان</h2>
+                    <hr class="w-75 m-auto border-2">
+                </div>
+                <img src="pic/Hospital-Google-Maps.png" class="mt-3 rounded-4" alt="">
+            </div>
+            <!-- forth div- social media -->
+            <div class=" f-media">
+                <div class="p-2 text-center">
+                    <h2> راه های ارتباطی</h2>
+                    <hr class="w-75 m-auto border-2">
+                    <div class=" mt-5">
+                        <div class="mt-4 d-flex gap-3 justify-content-center">
+                            <img src="social-media/icons8-telegram-48.png" alt="">
+                            <img src="social-media/icons8-twitter-circled-48.png" alt="">
+                        </div>
+                        <div class="mt-4 d-flex gap-3 justify-content-center">
+                            <img src="social-media/icons8-instagram-48.png" alt="">
+                            <img src="social-media/icons8-facebook-circled-48.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class=" text-center p-2 f-text text-white">
+        <h6>کلیه حقوق سایت برای بیمارستان دامپزشکی پت پارادایز محفوظ می باشد.</h6>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./product.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
